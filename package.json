@@ -1,0 +1,20 @@
+{
+  "name": "vision-script",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker that lets SendPulse chatbot flows identify products from photos, shared Instagram posts and voice notes.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test \"test/**/*.test.js\"",
+    "build:models": "node scripts/build-models.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

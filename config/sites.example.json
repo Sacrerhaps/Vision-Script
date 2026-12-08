@@ -1,0 +1,31 @@
+{
+  "shop": {
+    "brand": "Example Store",
+    "domain": "office furniture",
+    "locale": "en",
+    "language": "en",
+    "productTypes": ["chair", "desk", "sofa", "cabinet", "accessory"],
+    "models": ["atlas", "birch", "cedar", "delta", "elm", "fjord", "harbor", "juniper"],
+    "weakNames": ["delta", "harbor"],
+    "captionStopwords": ["new", "collection", "series", "available", "now"],
+    "catalog": {
+      "type": "html",
+      "baseUrl": "https://shop.example.com",
+      "categoryPath": "/c/{slug}",
+      "searchPath": "/search?q={query}",
+      "priceClass": "price-sale",
+      "currency": "USD"
+    }
+  },
+  "market": {
+    "brand": "Example Market",
+    "domain": "office furniture",
+    "locale": "en",
+    "productTypes": ["chair", "desk", "sofa", "cabinet", "accessory"],
+    "models": ["larch", "maple", "nordic"],
+    "catalog": {
+      "type": "woocommerce",
+      "baseUrl": "https://market.example.com"
+    }
+  }
+}

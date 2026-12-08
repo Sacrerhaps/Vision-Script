@@ -1,0 +1,12 @@
+# Copy to .dev.vars for `npm run dev`. In production use `wrangler secret put NAME`.
+BRIDGE_SECRET=change-me
+SENDPULSE_ID=your-sendpulse-api-id
+SENDPULSE_SECRET=your-sendpulse-api-secret
+OPENAI_API_KEY=your-openai-key
+TELEGRAM_BOT_TOKEN=your-telegram-bot-token
+
+# Optional
+# VISION_MODEL=gpt-4.1-mini
+# TRANSCRIBE_MODEL=gpt-4o-transcribe
+# AI_GATEWAY_API_KEY=
+# CONTACT_VARIABLE=image_description

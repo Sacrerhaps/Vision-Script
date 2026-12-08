@@ -1,0 +1,43 @@
+# Copy to wrangler.toml and edit. wrangler.toml is ignored by git.
+name = "vision-script"
+main = "src/worker.js"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "CONTACT_LOCK"
+class_name = "ContactLock"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ContactLock"]
+
+[vars]
+# Optional overrides, see README.
+# VISION_MODEL = "gpt-4.1-mini"
+# TRANSCRIBE_MODEL = "gpt-4o-transcribe"
+
+# Store configuration. If SITES is not set, config/sites.example.json is used.
+# The first site is the default for requests that do not send "site".
+[vars.SITES.shop]
+brand = "Example Store"
+domain = "office furniture"
+locale = "en"
+productTypes = ["chair", "desk", "sofa", "cabinet", "accessory"]
+models = ["atlas", "birch", "cedar", "delta", "elm", "fjord", "harbor", "juniper"]
+weakNames = ["delta", "harbor"]
+
+[vars.SITES.shop.catalog]
+type = "html"
+baseUrl = "https://shop.example.com"
+categoryPath = "/c/{slug}"
+searchPath = "/search?q={query}"
+priceClass = "price-sale"
+currency = "USD"
+
+# Secrets are not set here. Run:
+#   wrangler secret put BRIDGE_SECRET
+#   wrangler secret put SENDPULSE_ID
+#   wrangler secret put SENDPULSE_SECRET
+#   wrangler secret put OPENAI_API_KEY
+#   wrangler secret put TELEGRAM_BOT_TOKEN
