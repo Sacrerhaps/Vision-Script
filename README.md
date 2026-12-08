@@ -4,7 +4,7 @@ A Cloudflare Worker that sits between SendPulse chatbot flows and a vision model
 
 It works for Instagram, Telegram, WhatsApp and Facebook flows in SendPulse.
 
-CI: [![tests](https://github.com/Sacrerhaps/vision-script/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/vision-script/actions/workflows/ci.yml)
+CI: [![tests](https://github.com/Sacrerhaps/Vision-Script/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/Vision-Script/actions/workflows/ci.yml)
 
 ## Why it exists
 
